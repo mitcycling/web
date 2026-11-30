@@ -33,7 +33,10 @@
     {{ $heroPath := .Site.Params.heroImage | default "img/hero-team.jpg" | strings.TrimPrefix "/" }}
     {{ $heroRes := resources.Get $heroPath }}
     {{ if $heroRes }}
-    <img src="{{ $heroRes.RelPermalink }}" alt="" loading="eager">
+      {{ with $heroRes.Fill "720x540 Center" }}
+        <!-- chose hero 4/3 aspect ratio -->
+        <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="eager">
+      {{ end }}
     {{ else }}
     <img src="{{ $heroPath | absURL }}" alt="" loading="eager">
     {{ end }}
