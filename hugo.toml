@@ -21,7 +21,7 @@ summaryLength = 50
   raceEmail = "cycling-race@mit.edu"
   officersEmail = "cycling-all-officers@mit.edu"
   sponsorshipEmail = "cycling-sponsorship@mit.edu"
-  donateURL = "https://giving.mit.edu"
+  donateURL = "https://giving.mit.edu/form/?fundId=2720098#/"
   # Set your Behold.so widget ID here for a live Instagram feed (free at behold.so)
   beholdWidgetId = ""
   # Hero image path (relative to /static). Swap to a higher-res team photo when available.
