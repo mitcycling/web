@@ -1,5 +1,65 @@
 [
   {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Lorenzo Van munoz",
+    "place": 53,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "53 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Yaocheng Tian",
+    "place": 61,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "61 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Noah Paladino",
+    "place": 62,
+    "category": "Killer B Men/U19 Boys",
+    "finish": "62 of 68"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Yaocheng Tian",
+    "place": 27,
+    "category": "Beginner Men",
+    "finish": "27 of 62"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Lorenzo Van munoz",
+    "place": 30,
+    "category": "Beginner Men",
+    "finish": "30 of 62"
+  },
+  {
+    "date": "Dec 5 2026",
+    "date_iso": "2026-12-05",
+    "race": "The Ice Weasels Cometh",
+    "race_url": "https://www.crossresults.com/team/72",
+    "rider": "Noah Paladino",
+    "place": 39,
+    "category": "Beginner Men",
+    "finish": "39 of 62"
+  },
+  {
     "date": "Nov 21 2026",
     "date_iso": "2026-11-21",
     "race": "Secret Squirrel CX",
